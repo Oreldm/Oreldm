@@ -14,7 +14,7 @@
 | | |
 |---|---|
 | 🚀 **[Spacell](https://play.google.com/store/apps/details?id=dev.oreldm.spacell)** | Real-time online space arena for Android. Unity, a Mirror dedicated server on GCP, and my own analytics pipeline. Live on Google Play. |
-| 🎲 **[PipRank](https://piprank.com)** | Backgammon online against real players, on web, Android and iOS. |
+| 🎲 **[PipRank](https://piprank.com)** | Free online Backgammon & Mahbusa (Plakoto / Tapa) with separate Ranked Elo, 25-stage offline Story Mode, Watch Live spectating, and zero forced ads on Web, Android & iOS. [Fair Dice Roller](https://piprank.com/backgammon-dice-roller) · [Pip Calculator](https://piprank.com/pip-calculator) · [Dice Odds](https://piprank.com/dice-calculator) · [Mahbusa Engine](https://github.com/Oreldm/mahbusa-plakoto-engine) · [Open Dataset](https://github.com/Oreldm/backgammon-open-data) |
 | 🎯 **[CS2 Demo Lab](https://cs2demolab.com)** | CS2 demo analyzer for Windows: your costliest mistakes, why you died, every grenade and anti-strat from opponent demos, with any moment opened in real CS2. Runs on your own PC. [How I built it](https://oreldm-dev.web.app/cs2-demo-lab) · [Sample report](https://cs2demolab.com/sample-report) · [Tick calculator](https://cs2demolab.com/cs2-demo-tick-calculator) · [Guides](https://cs2demolab.com/guides) |
 | 📘 **[git-handbook](https://github.com/Oreldm/git-handbook)** | A practical reference page for every Git command. |
 
